@@ -1,0 +1,10 @@
+README.md
+app.py
+pyproject.toml
+slotsure.py
+slotsure_api.egg-info/PKG-INFO
+slotsure_api.egg-info/SOURCES.txt
+slotsure_api.egg-info/dependency_links.txt
+slotsure_api.egg-info/requires.txt
+slotsure_api.egg-info/top_level.txt
+tests/test_slotsure.py

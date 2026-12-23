@@ -23,7 +23,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-service = ReservationService(os.getenv("SLOTSURE_DATABASE", "slotsure.sqlite3"))
+service = ReservationService(os.getenv("SLOTSURE_DATABASE", "/tmp/slotsure.sqlite3"))
 API_TOKEN = os.getenv("SLOTSURE_API_TOKEN", "")
 
 
