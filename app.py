@@ -50,6 +50,11 @@ async def require_api_token(request, call_next):
     return await call_next(request)
 
 
+@app.get("/health")
+def health():
+    return {"status": "ok", "mode": "sqlite-reservation-api"}
+
+
 @app.post("/slots", status_code=status.HTTP_201_CREATED)
 def create_slot(payload: CreateSlotRequest):
     try:
